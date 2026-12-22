@@ -41,13 +41,13 @@ function App() {
       </div>
     </div>
 
-<div className="grid grid-cols-2">
-    <div className="bg-slate-600 p-4">Feature One</div>
-    <div>Feature Two</div>
-    <div>Feature Three</div>
-    <div>Feature Four</div>
-    <div>Feature Five</div>
-    <div>Feature Six</div>
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 text-white p-6 gap-6 text-center font-semibold text-2xl sm:text-lg">
+    <div className="bg-slate-600 p-4 rounded-full">Feature One</div>
+    <div className="bg-slate-600 p-4 rounded-full">Feature Two</div>
+    <div className="bg-slate-600 p-4 rounded-full">Feature Three</div>
+    <div className="bg-slate-600 p-4 rounded-full">Feature Four</div>
+    <div className="bg-slate-600 p-4 rounded-full">Feature Five</div>
+    <div className="bg-slate-600 p-4 rounded-full">Feature Six</div>
 </div>
     </div>
   )
