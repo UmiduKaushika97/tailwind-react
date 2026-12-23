@@ -42,12 +42,12 @@ function App() {
     </div>
 
 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 text-white p-6 gap-6 text-center font-semibold text-2xl sm:text-lg">
-    <div className="bg-slate-600 p-4 rounded-full">Feature One</div>
-    <div className="bg-slate-600 p-4 rounded-full">Feature Two</div>
-    <div className="bg-slate-600 p-4 rounded-full">Feature Three</div>
-    <div className="bg-slate-600 p-4 rounded-full">Feature Four</div>
-    <div className="bg-slate-600 p-4 rounded-full">Feature Five</div>
-    <div className="bg-slate-600 p-4 rounded-full">Feature Six</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600 hover-scale-105 transition-all duration-500">Feature One</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Two</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Three</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Four</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Five</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Six</div>
 </div>
     </div>
   )
