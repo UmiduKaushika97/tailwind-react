@@ -49,6 +49,7 @@ function App() {
     <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Five</div>
     <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Six</div>
     <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature Seven</div>
+    <div className="bg-slate-600 p-4 rounded-full hover:bg-slate-600">Feature eight</div>
     
 
 </div>
